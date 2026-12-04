@@ -1,14 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KKFKNZNF"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Maks Handyman & Smart Home Services",
+    "url": "https://handymaks.com",
+    "telephone": "+1-925-331-0962",
+    "priceRange": "$$",
+    "areaServed": [
+      "Sacramento, CA",
+      "Fair Oaks, CA",
+      "Folsom, CA",
+      "Roseville, CA",
+      "Citrus Heights, CA",
+      "Orangevale, CA",
+      "Granite Bay, CA",
+      "El Dorado Hills, CA"
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "reviewCount": "246"
+    }
+  }
+  </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Maks Handyman & Smart Home | Sacramento, CA</title>
-  <meta name="description" content="Trusted Sacramento Handyman, Smart Home & Security Camera Installer, TV Mounting, Drywall & Painting. 240+ 5-Star Reviews. Flat-Rate & Transparent Pricing." />
+  <meta name="description" content="Trusted Sacramento Handyman, Smart Home & Security Camera Installer, TV Mounting, Drywall & Painting. 246+ 5-Star Reviews. Flat-Rate & Transparent Pricing." />
   <style>
     :root {
-      --primary: #1e293b;      /* Темно-графитовый */
-      --accent: #f97316;       /* Яркий строительный оранжевый */
+      --primary: #1e293b;
+      --accent: #f97316;
       --accent-hover: #ea580c;
       --bg: #f8fafc;
       --card: #ffffff;
@@ -142,24 +175,13 @@
       border-radius: 10px;
       overflow: hidden;
     }
-    .photo-placeholder {
-      width: 100%;
-      height: 220px;
-      background: #e2e8f0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #64748b;
-      font-size: 0.9rem;
-      text-align: center;
-      padding: 16px;
-    }
     .photo-card img {
       width: 100%;
       height: 220px;
       object-fit: cover;
       display: block;
-    } .gallery-actions {
+    }
+    .gallery-actions {
       text-align: center;
       margin-top: 32px;
     }
@@ -226,12 +248,12 @@
       overflow-x: auto;
       scroll-snap-type: x mandatory;
       scroll-behavior: smooth;
-      scrollbar-width: none; /* Firefox */
+      scrollbar-width: none;
       padding-bottom: 8px;
     }
-    .reviews-carousel::-webkit-scrollbar { display: none; /* Chrome/Safari */ }
+    .reviews-carousel::-webkit-scrollbar { display: none; }
     .review-card {
-      flex: 0 0 calc((100% - 48px) / 3); /* Ровно 3 карточки на экране */
+      flex: 0 0 calc((100% - 48px) / 3);
       scroll-snap-align: start;
       background: var(--card);
       border: 1px solid var(--border);
@@ -246,10 +268,10 @@
     .review-tag { font-size: 0.8rem; color: var(--muted); }
 
     @media (max-width: 900px) {
-      .review-card { flex: 0 0 calc((100% - 24px) / 2); } /* 2 на планшете */
+      .review-card { flex: 0 0 calc((100% - 24px) / 2); }
     }
     @media (max-width: 640px) {
-      .review-card { flex: 0 0 100%; } /* 1 на телефоне */
+      .review-card { flex: 0 0 100%; }
     }
 
     /* Форма заявки */
@@ -310,7 +332,7 @@
       <nav>
         <a href="#services">Services</a>
         <a href="#gallery">Recent Work</a>
-        <a href="#reviews">Reviews (240+)</a>
+        <a href="#reviews">Reviews (246+)</a>
         <a href="#quote" class="header-cta">Get a Free Quote</a>
       </nav>
     </div>
@@ -319,21 +341,21 @@
   <!-- ПЕРВЫЙ ЭКРАН -->
   <div class="hero">
     <div class="hero-inner">
-      <div class="badge">★ 240+ Verified 5-Star Reviews • Sacramento & Surrounding Areas</div>
+      <div class="badge">★ 246+ Verified 5-Star Reviews • Sacramento & Surrounding Areas</div>
       <h1>Reliable Handyman & Smart Home Installation in Sacramento</h1>
       <p>From security cameras and TV mounting to drywall repair, interior painting, and outdoor pergolas — done cleanly, safely, and on schedule. Direct booking with transparent flat-rate pricing.</p>
       <div class="hero-buttons">
         <a href="#quote" class="btn-primary">Request a Free Estimate</a>
-        <!-- ЗАМЕНИ НОМЕР ТЕЛЕФОНА НИЖЕ -->
         <a href="tel:+19253310962" class="btn-secondary">Call / Text: (925) 331-0962</a>
       </div>
     </div>
   </div>
-<!-- TRUSTED PARTNER CARD -->
-<div style="background: linear-gradient(to bottom, #111827 50%, #ffffff 50%); padding: 0 20px; text-align: center;">
-  <img src="maks.jpg" alt="Maks S. - 5.0 Rating, 246 Reviews, 808 Completed Tasks" style="max-width: 560px; width: 100%; border-radius: 18px; box-shadow: 0 18px 40px rgba(15, 23, 42, 0.14); display: inline-block;" />
-</div>
-</div>
+
+  <!-- TRUSTED PARTNER CARD -->
+  <div style="background: linear-gradient(to bottom, #111827 50%, #f8fafc 50%); padding: 0 20px; text-align: center;">
+    <img src="maks.jpg" alt="Maks S. - 5.0 Rating, 246 Reviews, 808 Completed Tasks" style="max-width: 560px; width: 100%; border-radius: 18px; box-shadow: 0 18px 40px rgba(15, 23, 42, 0.14); display: inline-block;" />
+  </div>
+
   <!-- УСЛУГИ -->
   <section id="services">
     <h2 class="section-title">Services & Expertise</h2>
@@ -350,7 +372,7 @@
         </ul>
       </div>
 
-    <div class="card">
+      <div class="card">
         <h3>TV Mounting &amp; Ceiling Fixtures</h3>
         <ul>
           <li>TV mounting on drywall, wood studs &amp; concrete</li>
@@ -452,8 +474,7 @@
       <div class="photo-card"><img src="images/Work42.jpg" alt="Handyman Project 42" loading="lazy"><div class="photo-caption">Outdoor lights — Folsom</div></div>
       <div class="photo-card"><img src="images/Work43.jpg" alt="Handyman Project 43" loading="lazy"><div class="photo-caption">Christmas lights — Sacramento Area</div></div>
       <div class="photo-card"><img src="images/Work44.jpg" alt="Handyman Project 44" loading="lazy"><div class="photo-caption">TV Mounting with In-Wall Cable Concealment — Sacramento Area</div></div>
-      <div class="photo-card"><img src="images/Work45.jpg" alt="Handyman Project 45" loading="lazy"><div class="photo-caption">Louvered Aluminum Pergola — Sacramento Area</div></div>
-</div>
+    </div>
 
     <div class="gallery-actions">
       <button type="button" class="btn-load-more" id="loadMorePhotosBtn" onclick="showMorePhotos()">
@@ -549,40 +570,96 @@
           <div class="review-tag">Furniture Assembly</div>
         </div>
       </div>
+
       <div class="review-card">
-        <div class="stars">★★★★★</div>
-        <p>"Maks installed 6 PoE security cameras around our house and set up the NVR cleanly in the garage. All Ethernet cables were routed neatly through the attic with zero exposed wires. True networking pro."</p>
-        <div class="review-author">— David R. • Folsom, CA</div>
+        <div>
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"Maks installed 6 PoE security cameras around our house and set up the NVR cleanly in the garage. All Ethernet cables were routed neatly through the attic with zero exposed wires. True networking pro."</p>
+        </div>
+        <div>
+          <div class="review-author">— David R. • Folsom, CA</div>
+          <div class="review-tag">Smart Home &amp; Security</div>
+        </div>
       </div>
 
       <div class="review-card">
-        <div class="stars">★★★★★</div>
-        <p>"Hired him to mount our 85-inch TV above the fireplace and hide all HDMI and power cords inside the wall. Perfectly level, solid mount, and left the living room spotless."</p>
-        <div class="review-author">— Jessica M. • Fair Oaks, CA</div>
+        <div>
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"Hired him to mount our 85-inch TV above the fireplace and hide all HDMI and power cords inside the wall. Perfectly level, solid mount, and left the living room spotless."</p>
+        </div>
+        <div>
+          <div class="review-author">— Jessica M. • Fair Oaks, CA</div>
+          <div class="review-tag">TV Mounting</div>
+        </div>
       </div>
 
       <div class="review-card">
-        <div class="stars">★★★★★</div>
-        <p>"Did an incredible job and was able to complete the task a bit faster than I thought. We needed the pergola setup before hosting and he got the job done."</p>
-        <div class="review-author">— Victor S. • Roseville, CA</div>
+        <div>
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"Did an incredible job and was able to complete the task a bit faster than I thought. We needed the pergola setup before hosting and he got the job done."</p>
+        </div>
+        <div>
+          <div class="review-author">— Victor S. • Roseville, CA</div>
+          <div class="review-tag">Outdoor Assembly</div>
+        </div>
       </div>
 
       <div class="review-card">
-        <div class="stars">★★★★★</div>
-        <p>"Assembled a large backyard gazebo and anchored it to our concrete patio. Fast, organized, and came with all the right tools. Saved us an entire weekend of frustration."</p>
-        <div class="review-author">— Desiree B. • Granite Bay, CA</div>
+        <div>
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"Assembled a large backyard gazebo and anchored it to our concrete patio. Fast, organized, and came with all the right tools. Saved us an entire weekend of frustration."</p>
+        </div>
+        <div>
+          <div class="review-author">— Desiree B. • Granite Bay, CA</div>
+          <div class="review-tag">Outdoor Assembly</div>
+        </div>
       </div>
 
       <div class="review-card">
-        <div class="stars">★★★★★</div>
-        <p>"Maks helped me in my new home and worked on several projects. He was thorough and efficient."</p>
-        <div class="review-author">— Nina C. • Arden-Arcade, CA</div>
+        <div>
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"Maks helped me in my new home and worked on several projects. He was thorough and efficient."</p>
+        </div>
+        <div>
+          <div class="review-author">— Nina C. • Arden-Arcade, CA</div>
+          <div class="review-tag">Home Maintenance</div>
+        </div>
       </div>
 
       <div class="review-card">
-        <div class="stars">★★★★★</div>
-        <p>"Swapped out three old ceiling fans and hung a heavy dining room chandelier on a high ceiling. Very polite, communicative, and fair flat-rate pricing. Will definitely hire again!"</p>
-        <div class="review-author">— Sarah L. • El Dorado Hills, CA</div>
+        <div>
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"Swapped out three old ceiling fans and hung a heavy dining room chandelier on a high ceiling. Very polite, communicative, and fair flat-rate pricing. Will definitely hire again!"</p>
+        </div>
+        <div>
+          <div class="review-author">— Sarah L. • El Dorado Hills, CA</div>
+          <div class="review-tag">Lighting &amp; Fans</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section style="padding: 56px 20px; background: #f8fafc; border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0;">
+    <div style="max-width: 960px; margin: 0 auto; text-align: center;">
+      <h2 style="font-size: 30px; font-weight: 800; color: #0f172a; margin-bottom: 10px;">How It Works</h2>
+      <p style="color: #475569; font-size: 16px; margin-bottom: 36px;">Fast, straightforward booking with no middleman fees.</p>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; text-align: left;">
+        <div style="background: #ffffff; padding: 24px; border-radius: 14px; border: 1px solid #e2e8f0; box-shadow: 0 4px 12px rgba(15,23,42,0.04);">
+          <div style="width: 34px; height: 34px; border-radius: 50%; background: #ffedd5; color: #ea580c; font-weight: 800; display: flex; align-items: center; justify-content: center; margin-bottom: 14px;">1</div>
+          <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">Send Details or Photos</h3>
+          <p style="font-size: 14px; color: #475569; line-height: 1.5; margin: 0;">Fill out the 30-second form below or text project photos directly to <strong>(925) 331-0962</strong>.</p>
+        </div>
+        <div style="background: #ffffff; padding: 24px; border-radius: 14px; border: 1px solid #e2e8f0; box-shadow: 0 4px 12px rgba(15,23,42,0.04);">
+          <div style="width: 34px; height: 34px; border-radius: 50%; background: #ffedd5; color: #ea580c; font-weight: 800; display: flex; align-items: center; justify-content: center; margin-bottom: 14px;">2</div>
+          <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">Get a Flat-Rate Quote</h3>
+          <p style="font-size: 14px; color: #475569; line-height: 1.5; margin: 0;">Receive a clear, upfront price before we start — zero hidden platform markups or hourly surprises.</p>
+        </div>
+        <div style="background: #ffffff; padding: 24px; border-radius: 14px; border: 1px solid #e2e8f0; box-shadow: 0 4px 12px rgba(15,23,42,0.04);">
+          <div style="width: 34px; height: 34px; border-radius: 50%; background: #ffedd5; color: #ea580c; font-weight: 800; display: flex; align-items: center; justify-content: center; margin-bottom: 14px;">3</div>
+          <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">Clean, On-Time Work</h3>
+          <p style="font-size: 14px; color: #475569; line-height: 1.5; margin: 0;">I arrive on schedule with pro tools and hardware, complete the install cleanly, and leave your home spotless.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -593,7 +670,6 @@
     <p class="section-subtitle">Tell me what you need done. For the fastest estimate, you can also text photos of the project directly to <strong>(925) 331-0962</strong>.</p>
 
     <div class="contact-box">
-      <!-- ЗАМЕНИ maxsornetwork@gmail.com В СТРОКЕ НИЖЕ НА СВОЙ НАСТОЯЩИЙ EMAIL -->
       <form action="https://formsubmit.co/maxsornetwork@gmail.com" method="POST">
         <input type="hidden" id="emailSubject" name="_subject" value="New Handyman Quote Request" />
         <input type="hidden" name="_captcha" value="false" />
@@ -640,9 +716,16 @@
     <p><strong>Maks Handyman & Smart Home Services</strong> • Sacramento, CA</p>
     <p style="margin-top: 8px;">Serving Sacramento, Fair Oaks, Folsom, Citrus Heights, Orangevale & Roseville</p>
     <p style="margin-top: 12px; font-size: 0.8rem;">© 2026 Maks Handyman. All rights reserved.</p>
+    <p style="font-size: 12px; color: #94a3b8; margin-top: 8px; max-width: 720px; margin-left: auto; margin-right: auto;">
+      Residential handyman, assembly &amp; low-voltage installation services. Flat-rate quotes provided prior to work.
+    </p>
+    <p style="font-size: 12px; color: #94a3b8; margin-top: 6px;">
+      Privacy Policy: Contact details submitted through our quote form are used solely to respond to your service inquiry and are never sold or shared with third parties.
+    </p>
   </footer>
-<script>
-    // Карусель отзывов
+
+  <script>
+    // 1. Карусель отзывов
     function scrollReviews(direction) {
       const container = document.getElementById('reviewsCarousel');
       const card = container.querySelector('.review-card');
@@ -650,9 +733,9 @@
       container.scrollBy({ left: direction * scrollAmount, behavior: 'smooth' });
     }
 
-    // Поэтапная загрузка фотографий (сначала 6, затем по +3)
+    // 2. Поэтапная загрузка фотографий (сначала 6, затем по +6)
     const initialPhotos = 6;
-    const photosPerClick = 3;
+    const photosPerClick = 6;
     let visiblePhotos = initialPhotos;
 
     const allPhotoCards = document.querySelectorAll('#gallery .photo-card');
@@ -663,11 +746,13 @@
         card.style.display = index < visiblePhotos ? 'block' : 'none';
       });
 
-      if (visiblePhotos >= allPhotoCards.length) {
-        loadMoreBtn.style.display = 'none';
-      } else {
-        const remaining = allPhotoCards.length - visiblePhotos;
-        loadMoreBtn.textContent = `Show More Photos (${remaining} left)`;
+      if (loadMoreBtn) {
+        if (visiblePhotos >= allPhotoCards.length) {
+          loadMoreBtn.style.display = 'none';
+        } else {
+          const remaining = allPhotoCards.length - visiblePhotos;
+          loadMoreBtn.textContent = `Show More Photos (${remaining} left)`;
+        }
       }
     }
 
@@ -676,23 +761,23 @@
       updateGalleryVisibility();
     }
 
-    // Запускаем при открытии страницы
     updateGalleryVisibility();
-<script>
-  const quoteForm = document.querySelector('#quote form') || document.querySelector('form');
-  if (quoteForm) {
-    quoteForm.addEventListener('submit', function() {
-      const nameInput = document.getElementById('name') || quoteForm.querySelector('input[name="name"]');
-      const cityInput = document.getElementById('city') || quoteForm.querySelector('input[name="city"]');
-      const clientName = nameInput ? nameInput.value.trim() : 'Client';
-      const clientCity = cityInput ? cityInput.value.trim() : 'Sacramento';
-      const uniqueId = Math.floor(1000 + Math.random() * 9000);
-      const subjectField = document.getElementById('emailSubject');
-      if (subjectField) {
-        subjectField.value = `Quote #${uniqueId}: ${clientName} (${clientCity})`;
-      }
-    });
-  }
-</script>
+
+    // 3. Уникальный номер и тема для каждой заявки в Gmail
+    const quoteForm = document.querySelector('#quote form') || document.querySelector('form');
+    if (quoteForm) {
+      quoteForm.addEventListener('submit', function() {
+        const nameInput = document.getElementById('name') || quoteForm.querySelector('input[name="name"]');
+        const cityInput = document.getElementById('city') || quoteForm.querySelector('input[name="city"]');
+        const clientName = nameInput ? nameInput.value.trim() : 'Client';
+        const clientCity = cityInput ? cityInput.value.trim() : 'Sacramento';
+        const uniqueId = Math.floor(1000 + Math.random() * 9000);
+        const subjectField = document.getElementById('emailSubject');
+        if (subjectField) {
+          subjectField.value = `Quote #${uniqueId}: ${clientName} (${clientCity})`;
+        }
+      });
+    }
+  </script>
 </body>
 </html>
