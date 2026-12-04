@@ -681,7 +681,7 @@
 
     // Запускаем при открытии страницы
     updateGalleryVisibility();
-  </script>
+<script>
   const quoteForm = document.querySelector('#quote form') || document.querySelector('form');
   if (quoteForm) {
     quoteForm.addEventListener('submit', function() {
@@ -690,9 +690,12 @@
       const clientName = nameInput ? nameInput.value.trim() : 'Client';
       const clientCity = cityInput ? cityInput.value.trim() : 'Sacramento';
       const uniqueId = Math.floor(1000 + Math.random() * 9000);
-      document.getElementById('emailSubject').value = `Quote #${uniqueId}: ${clientName} (${clientCity})`;
+      const subjectField = document.getElementById('emailSubject');
+      if (subjectField) {
+        subjectField.value = `Quote #${uniqueId}: ${clientName} (${clientCity})`;
+      }
     });
   }
-</body>
+</script>
 </body>
 </html>
